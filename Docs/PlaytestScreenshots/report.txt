@@ -1,0 +1,15 @@
+Capsule 1,88, ground 0,25, humanoid True
+PASS Animator controller assigned
+PASS Idle/locomotion on start (Idle:1,00)
+PASS Space starts the run
+PASS Moving after start (2,5 m/s)
+PASS Slide capsule 0,75
+PASS Slide ends
+PASS Jump height 1,14
+PASS Lane right
+PASS Lane middle
+PASS Pause
+PASS Resume
+PASS Obstacles spawned [LowShort,HighShort]
+Live stretch done. state=GameOver, types=[LowShort,HighShort], score=67
+PLAYTEST PASSED
