@@ -1,5 +1,4 @@
 # Endless Runner – rozszerzenie (Unity)
-
 Skrypty rozszerzające endless runnera 3D na trzech torach:
 
 - **Chodzenie → bieg**: postać zaczyna rundę marszem, płynnie przyspiesza do biegu, a potem tempo rośnie z poziomem trudności. Animator dostaje prędkość w m/s i miesza Idle/Walk/Run w blend tree.
